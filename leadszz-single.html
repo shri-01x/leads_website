@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Leadszz — Lead generation marketing agency</title>
+  <meta name="description" content="Leadszz is a lead generation marketing agency. Email marketing, SMS marketing, blog writing, LinkedIn posts and social media, done for you." />
+  <meta property="og:title" content="Leadszz — Lead generation marketing agency" />
+  <meta property="og:description" content="Email and SMS marketing, blog writing, LinkedIn posts and social media that turn cold prospects into hot leads." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='31 0 128 72'%3E%3Cg fill='%23d4ff3a' transform='skewX(-16)'%3E%3Cpath transform='translate(54 0)' d='M0 0H56V13L19 59H56V72H0V59L37 13H0Z'/%3E%3Cpath transform='translate(104 0)' d='M0 0H56V13L19 59H56V72H0V59L37 13H0Z'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+/* Leadszz — global styles (colours, fonts, layout, responsive rules) */
+:root{
+  --ink:#0a0a0a;
+  --paper:#ffffff;
+  --lime:#d4f53c;
+  --ink-soft:rgba(10,10,10,.62);
+  --ink-line:rgba(10,10,10,.12);
+  --paper-soft:rgba(255,255,255,.62);
+  --paper-line:rgba(255,255,255,.14);
+  --f-display:"Inter Tight","Helvetica Neue",Arial,system-ui,sans-serif;
+  --f-serif:"Instrument Serif","Times New Roman",Georgia,serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --gl:max(clamp(18px,4vw,56px),env(safe-area-inset-left,0px));
+  --gr:max(clamp(18px,4vw,56px),env(safe-area-inset-right,0px));
+  --ease:cubic-bezier(.2,.7,.1,1);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-display);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+::selection{background:var(--lime);color:var(--ink)}
+.wrap{max-width:1320px;margin-inline:auto;padding-left:var(--gl);padding-right:var(--gr)}
+.serif{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.mono{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+svg.ic{fill:none;stroke:currentColor;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:8px;box-shadow:inset 0 0 0 1px currentColor}
+.tag i{width:7px;height:7px;background:var(--lime);border-radius:2px;display:inline-block}
+
+/* Buttons: squared, arrow slides */
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;height:58px;padding:0 22px;border-radius:12px;font-weight:600;font-size:16px;letter-spacing:-.01em;white-space:nowrap;transition:background .25s,color .25s,box-shadow .25s,transform .3s var(--ease)}
+.btn b{font-weight:500;display:inline-block;transition:transform .35s var(--ease)}
+.btn:hover b{transform:translateX(5px)}
+.btn:active{transform:scale(.98)}
+.btn-lime{background:var(--lime);color:var(--ink)}
+.btn-lime:hover{background:var(--paper)}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:#2a2a2a}
+.btn-ghost{box-shadow:inset 0 0 0 1.5px currentColor}
+.btn-ghost:hover{background:var(--paper);color:var(--ink)}
+
+/* ---------- Nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:var(--ink);color:var(--paper);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--paper-line)}
+.nav-in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px;gap:20px}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:23px;letter-spacing:-.06em}
+.logo .zz{width:46px;height:26px;color:var(--lime);flex:none;transition:transform .5s var(--ease)}
+.logo:hover .zz{transform:skewX(-6deg) translateX(2px)}
+.foot .logo .zz{width:60px;height:34px}
+.foot .logo{font-size:28px}
+.links{display:flex;gap:6px;padding:5px;border-radius:12px;box-shadow:inset 0 0 0 1px var(--paper-line)}
+.links a{font-size:14px;font-weight:500;padding:8px 14px;border-radius:8px;color:var(--paper-soft);transition:.25s}
+.links a:hover{color:var(--paper);background:rgba(255,255,255,.08)}
+.nav-r{justify-self:end;display:flex;gap:10px;align-items:center}
+.nav-r .btn{height:44px;padding:0 16px;font-size:14px;gap:14px}
+.burger{display:none;width:44px;height:44px;border-radius:10px;box-shadow:inset 0 0 0 1px var(--paper-line);place-items:center}
+.burger span{display:block;width:18px;height:1.5px;background:currentColor;position:relative;transition:.3s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:currentColor;transition:.3s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+.drop{border-top:1px solid var(--paper-line);padding:12px var(--gr) 22px var(--gl)}
+.drop a{display:flex;justify-content:space-between;font-size:26px;font-weight:700;letter-spacing:-.04em;padding:12px 0;border-bottom:1px solid var(--paper-line)}
+.drop a span{font-family:var(--f-mono);font-size:12px;color:var(--paper-soft);font-weight:400;letter-spacing:.1em;align-self:center}
+.drop a.btn{margin-top:18px;width:100%;font-size:16px;font-weight:600;letter-spacing:-.01em;padding:0 22px;height:56px;border-bottom:0;align-items:center}
+@media (max-width:1000px){.links{display:none}.nav-in{grid-template-columns:1fr auto}.nav-r .btn{display:none}.burger{display:grid}}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--ink);color:var(--paper);padding:clamp(56px,8vw,110px) 0 clamp(56px,7vw,96px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--paper-line) 1px,transparent 1px),linear-gradient(90deg,var(--paper-line) 1px,transparent 1px);background-size:64px 64px;opacity:.35;-webkit-mask-image:radial-gradient(ellipse at 50% 0,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 0,#000 10%,transparent 70%);pointer-events:none}
+.hero .wrap{position:relative}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.hero h1{font-size:clamp(48px,7.6vw,124px);font-weight:900;letter-spacing:-.06em;line-height:.88;margin:22px 0 0;text-wrap:balance}
+.hero h1 .serif{font-size:1.06em;color:var(--lime)}
+.hero h1 .u{position:relative;white-space:nowrap}
+.hero-side p{margin:0 0 28px;font-size:clamp(17px,1.4vw,20px);color:var(--paper-soft);max-width:40ch}
+.hero-side p strong{color:var(--paper);font-weight:600}
+.hero-btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* Funnel */
+.flow{margin-top:clamp(48px,6vw,84px);border-radius:28px;box-shadow:inset 0 0 0 1px var(--paper-line);padding:clamp(18px,2.4vw,32px);display:grid;grid-template-columns:270px minmax(0,1fr) minmax(300px,380px);gap:0;align-items:stretch;background:rgba(255,255,255,.02)}
+.flow-label{grid-column:1/-1;display:flex;justify-content:space-between;gap:16px;margin-bottom:22px;color:var(--paper-soft)}
+.flow-label b{color:var(--lime);font-weight:500}
+.nodes{display:flex;flex-direction:column;justify-content:space-between;gap:10px;height:400px}
+.node{display:grid;grid-template-columns:36px 1fr auto;align-items:center;gap:12px;height:62px;padding:0 14px 0 12px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--paper-line);background:var(--ink);transition:box-shadow .3s,transform .4s var(--ease)}
+.node:hover{box-shadow:inset 0 0 0 1px var(--lime);transform:translateX(4px)}
+.node .ni{width:36px;height:36px;border-radius:10px;background:var(--paper);color:var(--ink);display:grid;place-items:center}
+.node .ni svg{width:22px;height:22px}
+.node b{font-size:17px;font-weight:700;letter-spacing:-.03em}
+.node small{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--paper-soft)}
+.wires{height:400px;width:100%;display:block;overflow:visible}
+.wires path{fill:none;stroke:var(--paper-line);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.wires circle{fill:var(--lime)}
+.pipe{background:var(--paper);color:var(--ink);border-radius:20px;padding:20px;height:400px;display:flex;flex-direction:column;overflow:hidden}
+.pipe-h{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--ink-line)}
+.pipe-h strong{font-size:22px;font-weight:800;letter-spacing:-.05em}
+.live{display:inline-flex;align-items:center;gap:7px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(212,245,60,.8);animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 8px rgba(212,245,60,0)}100%{box-shadow:0 0 0 0 rgba(212,245,60,0)}}
+.rows{list-style:none;margin:0;padding:0;flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent)}
+.rows li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--ink-line);animation:slide .55s var(--ease)}
+@keyframes slide{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+.rows .ri{width:30px;height:30px;border-radius:8px;box-shadow:inset 0 0 0 1px var(--ink-line);display:grid;place-items:center}
+.rows .ri svg{width:17px;height:17px}
+.rows b{display:block;font-size:13.5px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rows span.s{display:block;font-size:12px;color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.st{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:6px;white-space:nowrap}
+.st.booked{background:var(--lime)}
+.st.replied{box-shadow:inset 0 0 0 1px var(--ink)}
+.st.new{background:var(--ink);color:var(--paper)}
+.drip{display:none}
+@media (max-width:1100px){.flow{grid-template-columns:240px minmax(0,1fr) 320px}}
+@media (max-width:860px){
+  .hero-top{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .nodes{height:auto;flex-direction:row;flex-wrap:wrap;gap:8px}
+  .node{flex:1 1 150px;height:54px}
+  .node .ni{width:30px;height:30px}
+  .node{grid-template-columns:30px 1fr}
+  .node small{display:none}
+  .wires{display:none}
+  .drip{display:flex;justify-content:center;height:70px;position:relative}
+  .drip::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:1px;background:var(--paper-line)}
+  .drip i{position:absolute;left:calc(50% - 4px);width:8px;height:8px;border-radius:50%;background:var(--lime);animation:fall 1.8s linear infinite}
+  .drip i:nth-child(2){animation-delay:.6s}.drip i:nth-child(3){animation-delay:1.2s}
+  .pipe{height:360px}
+}
+@keyframes fall{from{top:-4px;opacity:0}20%{opacity:1}80%{opacity:1}to{top:66px;opacity:0}}
+@media (max-width:520px){.hero-btns .btn{flex:1 1 100%}.flow{border-radius:20px}}
+
+/* ---------- Section heads ---------- */
+.sec{padding-block:clamp(84px,11vw,160px)}
+.h2{font-size:clamp(40px,5.8vw,92px);font-weight:900;letter-spacing:-.06em;line-height:.9;margin:20px 0 0;text-wrap:balance}
+.h2 .serif{font-size:1.06em}
+.lead{font-size:clamp(17px,1.4vw,20px);color:var(--ink-soft);max-width:44ch;margin:0}
+
+/* ---------- Data ---------- */
+.data-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:clamp(36px,4.5vw,64px)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:clamp(12px,1.4vw,18px)}
+.dc{container-type:inline-size;border-radius:28px;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:14px;box-shadow:inset 0 0 0 1.5px var(--ink);position:relative;overflow:hidden}
+.dc .mono{opacity:.7}
+.dc .num{white-space:nowrap;font-size:clamp(52px,36cqw,116px);font-weight:900;letter-spacing:-.075em;line-height:.82;font-variant-numeric:tabular-nums;margin-top:auto}
+.dc .num small{font-size:.42em;letter-spacing:-.04em;margin-left:.05em}
+.dc p{margin:0;font-size:15.5px;opacity:.7;max-width:34ch}
+.dc .ico{width:46px;height:46px;border-radius:12px;background:var(--ink);color:var(--lime);display:grid;place-items:center}
+.dc .ico svg{width:26px;height:26px}
+.dc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.dc.big{grid-row:span 2;background:var(--ink);color:var(--paper);box-shadow:none;justify-content:space-between;min-height:520px}
+.dc.big::after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(212,245,60,.22),transparent 65%);pointer-events:none}
+.dc.big .num{font-size:clamp(72px,38cqw,200px);color:var(--lime);margin-top:0}
+.dc.big .lbl{font-size:clamp(26px,2.4vw,36px);font-weight:800;letter-spacing:-.05em;line-height:1}
+.split{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:3px}
+.split i{display:block;height:100%;border-radius:3px;transform-origin:left;transform:scaleX(0);transition:transform 2s var(--ease)}
+.split i:first-child{background:var(--lime);flex:70}
+.split i:last-child{background:var(--paper);flex:50;transition-delay:.25s}
+.dgrid.in .split i{transform:none}
+.legend{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend span::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--lime)}
+.legend span:last-child::before{background:var(--paper)}
+.legend b{font-weight:700}
+.dc.ind{grid-column:2/span 2;background:var(--lime);box-shadow:none}
+.dc.ind .row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.dc.ind .num{margin-top:0}
+.dc.ind .mono{opacity:1}
+.ichips{display:flex;flex-direction:column;gap:8px;margin-inline:calc(clamp(22px,2.6vw,36px) * -1);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.chip-row{display:flex;gap:8px;width:max-content;will-change:transform}
+.chip-row span{font-size:14px;font-weight:600;padding:9px 14px;border-radius:9px;background:var(--ink);color:var(--paper);white-space:nowrap}
+.chip-row.r2 span{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+@keyframes chips{to{transform:translateX(-50%)}}
+@media (max-width:1000px){.dgrid{grid-template-columns:1fr 1fr}.dc.big{grid-column:1/-1;grid-row:auto;min-height:0;gap:28px}.dc.ind{grid-column:1/-1}}
+@media (max-width:820px){.data-head{grid-template-columns:1fr}}
+@media (max-width:560px){.dgrid{grid-template-columns:1fr}}
+
+/* ---------- Problem / compare ---------- */
+.cmp-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.6vw,20px)}
+.card{border-radius:28px;padding:clamp(26px,3.2vw,44px);display:flex;flex-direction:column;gap:22px}
+.card.off{box-shadow:inset 0 0 0 1.5px var(--ink-line);background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(10,10,10,.025) 14px 15px)}
+.card.on{background:var(--ink);color:var(--paper)}
+.card-h{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card h3{font-size:clamp(26px,2.6vw,38px);font-weight:800;letter-spacing:-.05em;line-height:1;margin:0}
+.card ul{list-style:none;margin:0;padding:0}
+.card li{display:grid;grid-template-columns:28px 1fr;gap:14px;align-items:start;padding:16px 0;border-top:1px solid var(--ink-line);font-size:17px;line-height:1.4}
+.card.on li{border-color:var(--paper-line)}
+.card li .mk{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:14px;font-weight:700;margin-top:-2px}
+.card.off li .mk{box-shadow:inset 0 0 0 1px var(--ink-line);color:var(--ink-soft)}
+.card.off li span:last-child{color:var(--ink-soft)}
+.card.on li .mk{background:var(--lime);color:var(--ink)}
+@media (max-width:820px){.cmp-head,.cmp{grid-template-columns:1fr}}
+
+/* ---------- Channel explorer ---------- */
+.exp-sec{border-top:1px solid var(--ink-line)}
+.exp-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,72px)}
+.exp{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:clamp(24px,4vw,64px);align-items:start}
+.tabs{display:flex;flex-direction:column;border-top:1px solid var(--ink)}
+.tab{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:12px;text-align:left;padding:20px 0;border-bottom:1px solid var(--ink-line);color:rgba(10,10,10,.32);transition:color .3s,padding .4s var(--ease)}
+.tab .n{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em}
+.tab .t{font-size:clamp(28px,3.2vw,46px);font-weight:800;letter-spacing:-.055em;line-height:1}
+.tab .t .serif{font-weight:400}
+.tab .go{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;opacity:0;transform:translateX(-8px);transition:.35s var(--ease);background:var(--lime);color:var(--ink);font-size:16px}
+.tab:hover{color:rgba(10,10,10,.6)}
+.tab[aria-selected="true"]{color:var(--ink);padding-left:10px;border-bottom-color:var(--ink)}
+.tab[aria-selected="true"] .go{opacity:1;transform:none}
+.panel{border-radius:28px;box-shadow:inset 0 0 0 1.5px var(--ink);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:560px;animation:fade .5s var(--ease)}
+@keyframes fade{from{opacity:.2;transform:translateY(10px)}to{opacity:1;transform:none}}
+.p-copy{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:18px}
+.p-copy h3{font-size:clamp(26px,2.4vw,36px);font-weight:800;letter-spacing:-.05em;line-height:1.02;margin:6px 0 0}
+.p-copy h3 .serif{font-weight:400}
+.p-copy p{margin:0;color:var(--ink-soft)}
+.p-copy ul{list-style:none;margin:auto 0 0;padding:0}
+.p-copy li{display:flex;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--ink-line);font-weight:500;font-size:15px}
+.p-copy li::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--lime);box-shadow:0 0 0 1px var(--ink);flex:none}
+.p-demo{background:var(--ink);color:var(--paper);padding:clamp(20px,2.6vw,34px);display:flex;flex-direction:column;justify-content:center;gap:12px;position:relative}
+.p-demo .mono{color:var(--paper-soft);position:absolute;top:20px;left:clamp(20px,2.6vw,34px);right:clamp(20px,2.6vw,34px);display:flex;justify-content:space-between;font-size:10.5px}
+@media (max-width:980px){.exp{grid-template-columns:1fr}.tabs{flex-direction:row;overflow-x:auto;border-top:0;gap:8px;scrollbar-width:none;padding-bottom:4px}.tabs::-webkit-scrollbar{display:none}.tab{grid-template-columns:auto;border:0;padding:10px 16px;border-radius:10px;box-shadow:inset 0 0 0 1px var(--ink-line);flex:none}.tab .n,.tab .go{display:none}.tab .t{font-size:17px;letter-spacing:-.02em;font-weight:700}.tab[aria-selected="true"]{padding-left:16px;background:var(--ink);color:var(--paper)}}
+@media (max-width:680px){.panel{grid-template-columns:1fr;min-height:0}.p-demo{padding-top:56px;min-height:380px}}
+
+/* demo mocks */
+.mk-mail{background:var(--paper);color:var(--ink);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;font-size:14px}
+.mk-mail .r{display:grid;grid-template-columns:50px 1fr;padding-bottom:9px;border-bottom:1px solid var(--ink-line);font-weight:600;font-size:13.5px}
+.mk-mail .r span{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;color:var(--ink-soft);font-weight:400;align-self:center;text-transform:uppercase}
+.mk-mail p{margin:4px 0 0;line-height:1.45}
+.mk-mail .b{align-self:flex-start;background:var(--ink);color:var(--paper);padding:9px 14px;border-radius:9px;font-weight:600;font-size:13px;margin-top:4px}
+.seq{display:flex;gap:6px;margin-top:4px}
+.seq span{flex:1;font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:8px 4px;border-radius:8px;box-shadow:inset 0 0 0 1px var(--paper-line);color:var(--paper-soft)}
+.seq span.on{background:var(--lime);color:var(--ink);box-shadow:none}
+.bub{max-width:86%;padding:11px 14px;border-radius:16px;font-size:14px;line-height:1.38}
+.bub.o{align-self:flex-end;background:var(--paper);color:var(--ink);border-bottom-right-radius:4px}
+.bub.i{align-self:flex-start;box-shadow:inset 0 0 0 1px var(--paper-soft);border-bottom-left-radius:4px}
+.bub.l{background:var(--lime);color:var(--ink)}
+.stamp{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--paper-soft);align-self:flex-end}
+.mk-blog{background:var(--paper);color:var(--ink);border-radius:16px;overflow:hidden}
+.mk-blog .cov{background:var(--lime);padding:22px 20px;font-size:30px;font-weight:900;letter-spacing:-.06em;line-height:.92}
+.mk-blog .cov .serif{font-weight:400}
+.mk-blog .bd{padding:16px 20px;display:flex;flex-direction:column;gap:8px}
+.mk-blog .bd i{display:block;height:8px;border-radius:4px;background:var(--ink-line)}
+.mk-blog .ft{display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:12px 20px;border-top:1px solid var(--ink-line)}
+.serp{font-size:12.5px;color:var(--paper-soft);border-left:2px solid var(--lime);padding-left:12px}
+.serp b{display:block;color:var(--paper);font-size:14px}
+.mk-li{background:var(--paper);color:var(--ink);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.mk-li .who{display:flex;gap:10px;align-items:center}
+.av{width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:800;font-size:14px;letter-spacing:-.04em;flex:none}
+.mk-li .who b{display:block;font-size:14.5px}
+.mk-li .who small{color:var(--ink-soft);font-size:12px}
+.mk-li p{margin:0;font-size:14px;line-height:1.45}
+.mk-li .slide{background:var(--ink);color:var(--paper);border-radius:12px;padding:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.mk-li .slide strong{font-size:58px;font-weight:900;letter-spacing:-.08em;line-height:.8;color:var(--lime)}
+.mk-li .slide span{font-size:17px;font-weight:800;letter-spacing:-.04em;line-height:1.05;text-align:right}
+.mk-li .rx{display:flex;gap:16px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+
+.mk-soc{background:var(--paper);color:var(--ink);border-radius:16px;overflow:hidden}
+.mk-soc .sh{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.mk-soc .sh .av{width:32px;height:32px;font-size:11px}
+.mk-soc .sh b{display:block;font-size:13.5px}
+.mk-soc .sh small{font-size:11px;color:var(--ink-soft)}
+.mk-soc .dots{margin-left:auto;letter-spacing:2px}
+.mk-soc .img{background:var(--lime);aspect-ratio:5/4;padding:18px;display:flex;flex-direction:column;justify-content:space-between}
+.mk-soc .img .kick{font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.mk-soc .img strong{font-size:40px;font-weight:900;letter-spacing:-.07em;line-height:.9}
+.mk-soc .img strong .serif{font-weight:400}
+.mk-soc .pill{align-self:flex-start;background:var(--ink);color:var(--paper);font-size:12px;font-weight:600;padding:7px 11px;border-radius:8px}
+.mk-soc .ac{display:flex;gap:16px;padding:10px 14px 4px;font-size:18px}
+.mk-soc p{margin:0;padding:0 14px 14px;font-size:13px;line-height:1.4}
+
+/* ---------- Process ---------- */
+.proc{background:var(--ink);color:var(--paper)}
+.proc-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,100px)}
+.proc-side{position:sticky;top:120px;align-self:start}
+.proc-side .lead{color:var(--paper-soft);margin-top:24px}
+.proc-side .btn{margin-top:32px}
+.tl{list-style:none;margin:0;padding:0 0 0 56px;position:relative}
+.tl::before{content:"";position:absolute;left:17px;top:8px;bottom:8px;width:2px;background:var(--paper-line)}
+.tl .fill{position:absolute;left:17px;top:8px;width:2px;height:0;background:var(--lime);transition:height .15s linear}
+.tl li{position:relative;padding-bottom:clamp(48px,6vw,84px)}
+.tl li:last-child{padding-bottom:0}
+.tl .dot{position:absolute;left:-56px;top:0;width:36px;height:36px;border-radius:10px;background:var(--ink);box-shadow:inset 0 0 0 1.5px var(--paper-line);display:grid;place-items:center;font-family:var(--f-mono);font-size:12px;transition:.4s}
+.tl li.on .dot{background:var(--lime);color:var(--ink);box-shadow:none}
+.tl .wk{color:var(--paper-soft)}
+.tl h3{font-size:clamp(30px,3.4vw,52px);font-weight:800;letter-spacing:-.055em;line-height:1;margin:12px 0 14px}
+.tl h3 .serif{font-weight:400}
+.tl p{margin:0;color:var(--paper-soft);font-size:17px;max-width:44ch}
+.tl .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tl .chips span{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:7px;box-shadow:inset 0 0 0 1px var(--paper-line)}
+@media (max-width:860px){.proc-grid{grid-template-columns:1fr}.proc-side{position:static}}
+
+/* ---------- Pricing ---------- */
+.pr-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(36px,4vw,56px)}
+.seg{display:flex;gap:6px;padding:6px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--ink-line);width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none;margin:0 auto 24px}
+.seg::-webkit-scrollbar{display:none}
+.seg button{display:inline-flex;align-items:center;gap:9px;height:48px;padding:0 18px;border-radius:10px;font-weight:600;font-size:15px;color:var(--ink-soft);white-space:nowrap;transition:.25s;flex:none}
+.seg button:hover{color:var(--ink)}
+.seg button svg{width:20px;height:20px}
+.seg button[aria-selected="true"]{background:var(--ink);color:var(--paper)}
+.seg button[aria-selected="true"] svg{color:var(--lime)}
+.plans{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.plans.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:880px;margin-inline:auto}
+.plan{border-radius:24px;box-shadow:inset 0 0 0 1.5px var(--ink);padding:clamp(22px,2.4vw,30px);display:flex;flex-direction:column;gap:18px;animation:fade .5s var(--ease) both}
+.plan:nth-child(2){animation-delay:.05s}.plan:nth-child(3){animation-delay:.1s}.plan:nth-child(4){animation-delay:.15s}
+.plan.hi{background:var(--ink);color:var(--paper);box-shadow:0 0 0 2px var(--lime)}
+.plan-top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:26px}
+.plan-top .mono{opacity:.7}
+.plan .bdg{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--lime);color:var(--ink);padding:5px 9px;border-radius:6px}
+.amt{display:flex;align-items:flex-start;gap:4px;line-height:.8}
+.amt .c{font-size:26px;font-weight:600;margin-top:.15em}
+.amt .n{font-size:clamp(60px,5.4vw,88px);font-weight:900;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.amt .m{align-self:flex-end;font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-bottom:.45em}
+.vol{padding-block:16px;border-block:1px solid var(--ink-line)}
+.plan.hi .vol{border-color:var(--paper-line)}
+.vol b{display:block;font-size:clamp(26px,2.2vw,32px);font-weight:800;letter-spacing:-.05em;line-height:1.05}
+.vol span{font-size:14px;opacity:.65}
+.meter{height:6px;border-radius:3px;background:var(--ink-line);margin-top:14px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--ink);border-radius:3px;transition:width .8s var(--ease)}
+.plan.hi .meter{background:var(--paper-line)}
+.plan.hi .meter i{background:var(--lime)}
+.unit{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.65;margin-top:10px;display:block}
+.plan ul{list-style:none;margin:0;padding:0}
+.plan li{display:flex;gap:10px;align-items:center;padding:7px 0;font-size:14.5px}
+.plan li::before{content:"";width:9px;height:9px;border-radius:3px;background:var(--lime);box-shadow:0 0 0 1px var(--ink);flex:none}
+.plan.hi li::before{box-shadow:none}
+.plan .btn{margin-top:auto;height:54px}
+.pr-note{text-align:center;margin:32px 0 0;color:var(--ink-soft);font-size:16px}
+.pr-note a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:1100px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.plans,.plans.two{grid-template-columns:1fr}}
+.faq-sec{border-top:1px solid var(--ink-line)}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,100px)}
+.faq{border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--ink-line)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;cursor:pointer;font-size:clamp(19px,1.7vw,24px);font-weight:700;letter-spacing:-.03em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pl{width:34px;height:34px;border-radius:9px;box-shadow:inset 0 0 0 1.5px var(--ink);display:grid;place-items:center;flex:none;font-size:20px;font-weight:400;transition:.35s var(--ease)}
+.faq details[open] summary .pl{background:var(--lime);box-shadow:none;transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 50px 26px 0;color:var(--ink-soft);font-size:17px;max-width:60ch}
+@media (max-width:860px){.faq-grid{grid-template-columns:1fr}}
+
+/* ---------- CTA ---------- */
+.cta{background:var(--lime);color:var(--ink);padding-block:clamp(72px,10vw,140px);overflow:hidden;position:relative}
+.cta-in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:40px;align-items:end}
+.cta h2{font-size:clamp(52px,9vw,150px);font-weight:900;letter-spacing:-.07em;line-height:.84;margin:22px 0 0;text-wrap:balance}
+.cta h2 .serif{font-weight:400;font-size:1.05em}
+.cta p{margin:0 0 26px;font-size:clamp(17px,1.4vw,20px);max-width:36ch}
+.cta .tag i{background:var(--ink)}
+@media (max-width:860px){.cta-in{grid-template-columns:1fr}}
+
+/* ---------- Footer ---------- */
+.foot{background:var(--ink);color:var(--paper);padding:clamp(56px,7vw,88px) 0 calc(env(safe-area-inset-bottom,0px) + 28px)}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px}
+.foot .about p{color:var(--paper-soft);max-width:34ch;margin:18px 0 0}
+.foot h4{font-family:var(--f-mono);font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--paper-soft);margin:0 0 16px}
+.foot ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.foot a:hover{color:var(--lime)}
+.foot address{font-style:normal;line-height:1.5}
+.foot .k{display:block;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--paper-soft)}
+.legal{margin-top:56px;padding-top:24px;border-top:1px solid var(--paper-line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--paper-soft)}
+@media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* ---------- Responsive polish ---------- */
+html{-webkit-tap-highlight-color:transparent}
+img,svg{max-width:100%}
+.drop{max-height:calc(100dvh - 72px - env(safe-area-inset-top,0px));overflow-y:auto;overscroll-behavior:contain}
+.p-demo .mono{flex-wrap:wrap;gap:4px 14px}
+.swipe{display:none}
+@media (max-width:980px){
+  .tabs{flex-wrap:wrap;overflow:visible}
+}
+@media (max-width:620px){
+  .seg{flex-wrap:wrap;width:100%}
+  .seg button{flex:1 1 auto;justify-content:center;height:44px;padding:0 12px;font-size:14px}
+  .plans,.plans.two{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(var(--gl) * -1);padding:4px var(--gr) 10px var(--gl);scroll-padding-left:var(--gl);scrollbar-width:none;max-width:none}
+  .plans::-webkit-scrollbar{display:none}
+  .plan{flex:0 0 86%;scroll-snap-align:start}
+  .swipe{display:flex;justify-content:space-between;align-items:center;margin:14px 0 0;color:var(--ink-soft)}
+  .swipe .dots{display:flex;gap:6px}
+  .swipe .dots i{width:8px;height:8px;border-radius:3px;background:var(--ink-line);transition:.3s}
+  .swipe .dots i.on{background:var(--ink);width:22px}
+  .p-copy ul{margin-top:8px}
+  .cta h2{font-size:clamp(46px,14vw,72px)}
+  .tl{padding-left:50px}
+  .tl .dot{left:-50px;width:32px;height:32px}
+  .tl::before,.tl .fill{left:15px}
+}
+@media (max-width:380px){
+  .wrap{--gl:16px;--gr:16px}
+  .hero h1{font-size:44px}
+  .h2{font-size:34px}
+  .btn{height:54px;padding:0 18px;font-size:15px}
+  .amt .n{font-size:58px}
+}
+@media (max-height:500px) and (orientation:landscape){
+  .nav-in{height:60px}
+  .hero{padding-top:40px}
+}
+
+/* motion */
+.js .rv{opacity:.001;transform:translateY(28px);transition:opacity .8s var(--ease),transform 1s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none}
+  .dgrid .split i{transition-duration:2s!important}
+}
+
+.tl li.fill{padding:0}
+  </style>
+</head>
+<body>
+  <!-- SVG sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="logo-zz" viewBox="31 0 128 72">
+        <g fill="currentColor" transform="skewX(-16)">
+          <path transform="translate(54 0)" d="M0 0H56V13L19 59H56V72H0V59L37 13H0Z" />
+          <path transform="translate(104 0)" d="M0 0H56V13L19 59H56V72H0V59L37 13H0Z" />
+        </g>
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 100 100"><rect x="12" y="24" width="76" height="54" rx="6" /><path d="M12 30l38 27 38-27" /></symbol>
+      <symbol id="i-sms" viewBox="0 0 100 100"><rect x="28" y="8" width="44" height="84" rx="10" /><path d="M44 16h12" /><path d="M38 36h24M38 48h24M38 60h14" /><circle cx="50" cy="80" r="3" /></symbol>
+      <symbol id="i-pen" viewBox="0 0 100 100"><path d="M22 10h38l18 18v62H22z" /><path d="M60 10v18h18" /><path d="M34 46h32M34 58h32M34 70h20" /></symbol>
+      <symbol id="i-soc" viewBox="0 0 100 100"><rect x="14" y="14" width="72" height="72" rx="20" /><path d="M50 68c-14-8-17-17-12-21 4-3 9-1 12 4 3-5 8-7 12-4 5 4 2 13-12 21z" /><circle cx="70" cy="30" r="3" /></symbol>
+      <symbol id="i-net" viewBox="0 0 100 100"><circle cx="50" cy="32" r="12" /><path d="M28 74a22 22 0 0 1 44 0" /><circle cx="18" cy="52" r="7" /><circle cx="82" cy="52" r="7" /></symbol>
+    </defs>
+  </svg>
+
+  <!-- Nav -->
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a href="#top" class="logo" aria-label="Leadszz home">
+        <svg class="zz" aria-hidden="true"><use href="#logo-zz" /></svg>
+        Leadszz
+      </a>
+      <nav class="links" aria-label="Sections">
+        <a href="#data">Data</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-r">
+        <a class="btn btn-lime" href="https://calendly.com/pays-demo/social-media-meeting" target="_blank" rel="noopener">Book a Meeting <b>→</b></a>
+        <button class="burger" id="burger" aria-expanded="false" aria-controls="drop" aria-label="Menu">
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <div class="drop" id="drop" hidden>
+      <a href="#data">Data <span>01</span></a>
+      <a href="#services">Services <span>02</span></a>
+      <a href="#process">Process <span>03</span></a>
+      <a href="#pricing">Pricing <span>04</span></a>
+      <a href="#faq">FAQ <span>05</span></a>
+      <a href="#contact">Contact <span>06</span></a>
+      <a class="btn btn-lime" href="https://calendly.com/pays-demo/social-media-meeting" target="_blank" rel="noopener">Book a Meeting <b>→</b></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="h1">
+      <div class="wrap">
+        <div class="hero-top">
+          <div>
+            <span class="tag"><i></i>Lead generation agency</span>
+            <h1 id="h1">We turn cold prospects into <span class="serif">hot</span> leads.</h1>
+          </div>
+          <div class="hero-side">
+            <p>
+              Leadszz runs your <strong>email and SMS marketing</strong>, writes your <strong>blog</strong>, posts on
+              <strong>LinkedIn</strong> and manages your <strong>social media</strong>. Five channels, one tool, one goal:
+              more conversations with people ready to buy.
+            </p>
+            <div class="hero-btns">
+              <a class="btn btn-lime" href="https://calendly.com/pays-demo/social-media-meeting" target="_blank" rel="noopener">Book a Meeting <b>→</b></a>
+              <a class="btn btn-ghost" href="#services">Explore Services <b>↓</b></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flow" aria-label="How five channels feed one pipeline">
+          <div class="flow-label mono"><span>5 channels in</span><span><b>●</b> 1 pipeline out</span></div>
+
+          <div class="nodes">
+            <div class="node"><span class="ni"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-mail" /></svg></span><b>Email</b><small>Inbox</small></div>
+            <div class="node"><span class="ni"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-sms" /></svg></span><b>SMS</b><small>Text</small></div>
+            <div class="node"><span class="ni"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-pen" /></svg></span><b>Blog</b><small>SEO</small></div>
+            <div class="node"><span class="ni"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-net" /></svg></span><b>LinkedIn</b><small>B2B</small></div>
+            <div class="node"><span class="ni"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-soc" /></svg></span><b>Social Media</b><small>Feeds</small></div>
+          </div>
+
+          <!-- Lines with lime dots flowing from each channel into the pipeline -->
+          <svg class="wires" viewBox="0 0 400 400" preserveAspectRatio="none" aria-hidden="true">
+            <path id="w0" d="M0 31 C 200 31, 200 200, 400 200" />
+            <path id="w1" d="M0 115 C 200 115, 200 200, 400 200" />
+            <path id="w2" d="M0 200 C 200 200, 200 200, 400 200" />
+            <path id="w3" d="M0 285 C 200 285, 200 200, 400 200" />
+            <path id="w4" d="M0 369 C 200 369, 200 200, 400 200" />
+            <circle r="4"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite"><mpath href="#w0" /></animateMotion></circle>
+            <circle r="4"><animateMotion dur="2.6s" begin=".9s" repeatCount="indefinite"><mpath href="#w1" /></animateMotion></circle>
+            <circle r="4"><animateMotion dur="2.6s" begin=".4s" repeatCount="indefinite"><mpath href="#w2" /></animateMotion></circle>
+            <circle r="4"><animateMotion dur="2.6s" begin="1.5s" repeatCount="indefinite"><mpath href="#w3" /></animateMotion></circle>
+            <circle r="4"><animateMotion dur="2.6s" begin="2s" repeatCount="indefinite"><mpath href="#w4" /></animateMotion></circle>
+          </svg>
+
+          <div class="drip" aria-hidden="true"><i></i><i></i><i></i></div>
+
+          <div class="pipe">
+            <div class="pipe-h"><strong>Your pipeline</strong><span class="live">Live</span></div>
+            <ul class="rows" id="feedRows" aria-hidden="true"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data -->
+    <section class="sec" id="data" aria-labelledby="data-h">
+      <div class="wrap">
+        <div class="data-head rv">
+          <div>
+            <span class="tag"><i></i>Our database</span>
+            <h2 class="h2" id="data-h">120 million businesses. <span class="serif">Ready</span> to reach.</h2>
+          </div>
+          <p class="lead">Our database powers your email and SMS campaigns, so we can target exactly the businesses, industries and locations you want to sell to.</p>
+        </div>
+
+        <div class="dgrid" id="dgrid">
+          <article class="dc big">
+            <div class="dc-top">
+              <span class="mono">Total businesses</span>
+              <span class="mono" style="color:var(--lime);opacity:1">● Database</span>
+            </div>
+            <div>
+              <div class="num" data-counter data-to="120" data-suffix="M" data-big="1"></div>
+              <div class="lbl" style="margin-top:14px">business records</div>
+            </div>
+            <div>
+              <div class="split" aria-hidden="true"><i></i><i></i></div>
+              <div class="legend" style="margin-top:14px">
+                <span><b data-counter data-to="70" data-suffix="M" data-delay="480" data-big="0"></b>&#160;email IDs</span>
+                <span><b data-counter data-to="50" data-suffix="M" data-delay="600" data-big="0"></b>&#160;mobile numbers</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="dc">
+            <div class="dc-top"><span class="mono">Email IDs</span><span class="ico"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-mail" /></svg></span></div>
+            <div class="num" data-counter data-to="70" data-suffix="M" data-delay="120" data-big="1"></div>
+            <p>Business email addresses for cold outreach and nurture campaigns.</p>
+          </article>
+
+          <article class="dc">
+            <div class="dc-top"><span class="mono">Mobile Numbers</span><span class="ico"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-sms" /></svg></span></div>
+            <div class="num" data-counter data-to="50" data-suffix="M" data-delay="240" data-big="1"></div>
+            <p>Business mobile numbers for SMS campaigns and one-to-one texting.</p>
+          </article>
+
+          <article class="dc ind">
+            <div class="row">
+              <div>
+                <span class="mono">Industries covered</span>
+                <div style="margin-top:12px"><div class="num" data-counter data-to="400" data-suffix="+" data-delay="360" data-big="1"></div></div>
+              </div>
+              <p style="opacity:0.8">Whoever your ideal customer is, they're very likely in here.</p>
+            </div>
+            <div class="ichips" id="ichips" aria-label="Example industries">
+              <div class="chip-row" id="chipRow1"></div>
+              <div class="chip-row r2" id="chipRow2" aria-hidden="true"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="sec" id="why" style="border-top:1px solid var(--ink-line)" aria-labelledby="why-h">
+      <div class="wrap">
+        <div class="cmp-head rv">
+          <div>
+            <span class="tag"><i></i>Why Leadszz</span>
+            <h2 class="h2" id="why-h">Leads don't vanish. They just go <span class="serif">quiet.</span></h2>
+          </div>
+          <p class="lead">Most prospects need several touches before they reply. Without a system, they slip away. With one, they end up on your calendar.</p>
+        </div>
+        <div class="cmp">
+          <article class="card off rv">
+            <div class="card-h"><h3>Doing it alone</h3><span class="tag" style="color:var(--ink-soft)">Before</span></div>
+            <ul>
+              <li><span class="mk">✕</span><span>One email sent, no follow-up, no reply</span></li>
+              <li><span class="mk">✕</span><span>New leads wait days for a reply</span></li>
+              <li><span class="mk">✕</span><span>Blog hasn't been updated in months</span></li>
+              <li><span class="mk">✕</span><span>LinkedIn profile goes silent between deals</span></li>
+              <li><span class="mk">✕</span><span>Social pages look abandoned</span></li>
+              <li><span class="mk">✕</span><span>No idea which channel actually works</span></li>
+            </ul>
+          </article>
+          <article class="card on rv">
+            <div class="card-h"><h3>With <span class="serif">Leadszz</span></h3><span class="tag" style="color:var(--lime)">After</span></div>
+            <ul>
+              <li><span class="mk">✓</span><span>Email sequences that follow up for you</span></li>
+              <li><span class="mk">✓</span><span>SMS reaches new leads while interest is high</span></li>
+              <li><span class="mk">✓</span><span>Fresh SEO articles that bring in buyers</span></li>
+              <li><span class="mk">✓</span><span>Steady LinkedIn posts in your own voice</span></li>
+              <li><span class="mk">✓</span><span>Social media that keeps you top of mind</span></li>
+              <li><span class="mk">✓</span><span>Monthly reporting on what's working</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="sec exp-sec" id="services" aria-labelledby="svc-h">
+      <div class="wrap">
+        <div class="exp-head rv">
+          <div>
+            <span class="tag"><i></i>Services</span>
+            <h2 class="h2" id="svc-h">Five channels. <span class="serif">One</span> pipeline.</h2>
+          </div>
+          <p class="lead">Pick a channel to see what we do and what it looks like when it lands.</p>
+        </div>
+
+        <div class="exp">
+          <div class="tabs" id="svcTabs" role="tablist" aria-label="Services"></div>
+          <div class="panel" id="panel" role="tabpanel" aria-labelledby="t0"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="sec proc" id="process" aria-labelledby="pr-h">
+      <div class="wrap proc-grid">
+        <div class="proc-side">
+          <span class="tag"><i></i>Process</span>
+          <h2 class="h2" id="pr-h">From first chat to a <span class="serif">full</span> pipeline.</h2>
+          <p class="lead">One tool runs every channel, so your emails, SMS, blog, LinkedIn and social media all tell the same story and point to the same next step.</p>
+          <a class="btn btn-lime" href="https://calendly.com/pays-demo/social-media-meeting" target="_blank" rel="noopener">Get started <b>→</b></a>
+        </div>
+        <ol class="tl" id="tlList">
+          <li class="fill" id="tlFill" aria-hidden="true"></li>
+          <li class="tl-step">
+            <span class="dot">01</span>
+            <span class="mono wk">Week 1</span>
+            <h3>Discovery <span class="serif">meeting</span></h3>
+            <p>We learn your offer, your ideal customer and what a good lead looks like for your business.</p>
+            <div class="chips"><span>Offer</span><span>Ideal customer</span><span>Goals</span></div>
+          </li>
+          <li class="tl-step">
+            <span class="dot">02</span>
+            <span class="mono wk">Week 1–2</span>
+            <h3>Strategy &amp; <span class="serif">setup</span></h3>
+            <p>We choose the right channels, build your lists and write the first round of emails, SMS and posts for your approval.</p>
+            <div class="chips"><span>Channel plan</span><span>Lists</span><span>First drafts</span></div>
+          </li>
+          <li class="tl-step">
+            <span class="dot">03</span>
+            <span class="mono wk">Week 2+</span>
+            <h3>Go <span class="serif">live</span></h3>
+            <p>Campaigns launch across email, SMS, your blog, LinkedIn and social media. Replies and leads come straight to you.</p>
+            <div class="chips"><span>Launch</span><span>Follow-ups</span><span>Lead hand-off</span></div>
+          </li>
+          <li class="tl-step">
+            <span class="dot">04</span>
+            <span class="mono wk">Every month</span>
+            <h3>Report &amp; <span class="serif">improve</span></h3>
+            <p>You see what's working. We sharpen the messaging and double down on the channels that bring the best leads.</p>
+            <div class="chips"><span>Reporting</span><span>Testing</span><span>Optimising</span></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="sec" id="pricing" aria-labelledby="price-h">
+      <div class="wrap">
+        <div class="pr-head rv">
+          <div>
+            <span class="tag"><i></i>Pricing</span>
+            <h2 class="h2" id="price-h">Simple monthly <span class="serif">pricing.</span></h2>
+          </div>
+          <p class="lead">Pick a service, then pick the volume that fits. Every plan is billed per month.</p>
+        </div>
+
+        <div class="seg" id="pricingTabs" role="tablist" aria-label="Pricing by service"></div>
+        <div class="plans" id="plansGrid" role="tabpanel" aria-live="polite"></div>
+
+        <div class="swipe mono" aria-hidden="true">
+          <span>Swipe for more plans →</span>
+          <span class="dots" id="swipeDots"></span>
+        </div>
+
+        <p class="pr-note">
+          Want more than one service, or bigger volume? <a href="https://calendly.com/pays-demo/social-media-meeting" target="_blank" rel="noopener">Book a meeting</a> and we'll put together a package for you.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="sec faq-sec" id="faq" aria-labelledby="faq-h">
+      <div class="wrap faq-grid">
+        <div class="rv">
+          <span class="tag"><i></i>FAQ</span>
+          <h2 class="h2" id="faq-h">Good <span class="serif">questions.</span></h2>
+          <p class="lead" style="margin-top:22px">Something else on your mind? Ask us in a quick meeting.</p>
+        </div>
+        <div class="faq rv">
+          <details open>
+            <summary>Do I need all five channels?<span class="pl">+</span></summary>
+            <p>No. Many clients start with one or two channels and add more once they see results. In our first meeting we'll recommend where to start based on who you sell to.</p>
+          </details>
+          <details>
+            <summary>Which social media platforms do you cover?<span class="pl">+</span></summary>
+            <p>Instagram, Facebook and TikTok, alongside LinkedIn. We plan, design and post your content, and follow up on comments and DMs so interested followers become leads.</p>
+          </details>
+          <details>
+            <summary>Are the prices monthly?<span class="pl">+</span></summary>
+            <p>Yes. Every plan is billed per month. You can run a single service or combine several, and change plans as you grow.</p>
+          </details>
+          <details>
+            <summary>Who writes the content?<span class="pl">+</span></summary>
+            <p>We do. Our team writes every email, SMS, blog post, LinkedIn post and social media post in your brand's voice, and you approve the first round before anything goes out.</p>
+          </details>
+          <details>
+            <summary>Is your SMS and email outreach compliant?<span class="pl">+</span></summary>
+            <p>We build campaigns around opt-in lists, clear opt-out options and sending best practices, so your messages stay compliant and your sender reputation stays healthy.</p>
+          </details>
+          <details>
+            <summary>How do I know it's working?<span class="pl">+</span></summary>
+            <p>You get a monthly report covering replies, leads and meetings booked by channel, plus what we're changing next month to improve results.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" aria-labelledby="cta-h">
+      <div class="wrap cta-in">
+        <div>
+          <span class="tag"><i></i>Ready when you are</span>
+          <h2 id="cta-h">Let's fill your <span class="serif">pipeline.</span></h2>
+        </div>
+        <div>
+          <p>Book a quick meeting, tell us who you want to reach, and we'll show you the fastest way to get them talking to you.</p>
+          <a class="btn btn-ink" href="https://calendly.com/pays-demo/social-media-meeting" target="_blank" rel="noopener">Book a Meeting <b>→</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="foot" id="contact">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="about">
+          <a href="#top" class="logo" aria-label="Leadszz home">
+            <svg class="zz" aria-hidden="true"><use href="#logo-zz" /></svg>
+            Leadszz
+          </a>
+          <p>Lead generation marketing agency. Email, SMS, blog, LinkedIn and social media, done for you.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><span class="k">Direct</span><a href="tel:+18334007297">(833) 400-PAYS</a></li>
+            <li><span class="k">WhatsApp</span><a href="https://wa.me/13057359857" target="_blank" rel="noopener">(305) 735-9857</a></li>
+            <li><span class="k">Email</span><a href="mailto:support@payspos.com">support@payspos.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Offices</h4>
+          <ul>
+            <li><address><span class="k">HQ</span>6203 San Ignacio Ave #110<br />San Jose, CA 95119</address></li>
+            <li><address><span class="k">Florida</span>7900 Oak Lane, Suite 400<br />Miami Lakes, FL 33016</address></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul id="footerServices">
+            <li><a href="#services" data-svc="0">Email Marketing</a></li>
+            <li><a href="#services" data-svc="1">SMS Marketing</a></li>
+            <li><a href="#services" data-svc="2">Blog Writing</a></li>
+            <li><a href="#services" data-svc="3">LinkedIn Posts</a></li>
+            <li><a href="#services" data-svc="4">Social Media</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© <span id="yr"></span> Leadszz. All rights reserved.</span>
+        <span>More leads. Less chasing.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const BOOKING_URL = 'https://calendly.com/pays-demo/social-media-meeting';
+
+      // ---------- Copyright year ----------
+      document.getElementById('yr').textContent = new Date().getFullYear();
+
+      // ---------- Mobile nav ----------
+      const burger = document.getElementById('burger');
+      const drop = document.getElementById('drop');
+      let menuOpen = false;
+      function setMenu(next) {
+        menuOpen = next;
+        burger.setAttribute('aria-expanded', String(menuOpen));
+        drop.hidden = !menuOpen;
+      }
+      burger.addEventListener('click', () => setMenu(!menuOpen));
+      drop.addEventListener('click', (e) => {
+        if (e.target.closest('a')) setMenu(false);
+      });
+      window.addEventListener('resize', () => {
+        if (window.innerWidth > 1000 && menuOpen) setMenu(false);
+      });
+
+      // ---------- Scroll reveal (.rv -> .in) ----------
+      (function initReveal() {
+        const els = Array.from(document.querySelectorAll('.rv'));
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!('IntersectionObserver' in window) || reduce) {
+          els.forEach((el) => el.classList.add('in'));
+          return;
+        }
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) {
+                e.target.classList.add('in');
+                io.unobserve(e.target);
+              }
+            });
+          },
+          { rootMargin: '0px 0px -8% 0px' }
+        );
+        els.forEach((el) => io.observe(el));
+      })();
+
+      // ---------- Hero live pipeline feed ----------
+      const FEED = [
+        { icon: 'mail', title: 'Dana K. replied', sub: '“Can we talk Thursday?”', status: 'replied', label: 'Replied' },
+        { icon: 'sms', title: 'Marcus T. booked', sub: 'Tue · 2:00 PM meeting', status: 'booked', label: 'Booked' },
+        { icon: 'net', title: 'Head of Sales, Arcline', sub: 'Commented on your post', status: 'new', label: 'New' },
+        { icon: 'soc', title: 'New DMs on Instagram', sub: 'From your latest reel', status: 'new', label: 'New' },
+        { icon: 'pen', title: 'Form fill from blog', sub: '“7 ways to turn visitors…”', status: 'new', label: 'New' },
+        { icon: 'mail', title: 'Priya S. replied', sub: '“Send over the proposal.”', status: 'replied', label: 'Replied' },
+        { icon: 'sms', title: '42 SMS opt-ins', sub: 'Spring offer campaign', status: 'new', label: 'New' },
+        { icon: 'soc', title: 'Leo R. booked', sub: 'Thu · 11:30 AM meeting', status: 'booked', label: 'Booked' },
+      ];
+      const MAX_ROWS = 7;
+      const feedRows = document.getElementById('feedRows');
+
+      function createFeedRow(item) {
+        const li = document.createElement('li');
+        li.innerHTML =
+          '<span class="ri"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-' + item.icon + '" /></svg></span>' +
+          '<div><b></b><span class="s"></span></div>' +
+          '<span class="st ' + item.status + '"></span>';
+        li.querySelector('b').textContent = item.title;
+        li.querySelector('.s').textContent = item.sub;
+        li.querySelector('.st').textContent = item.label;
+        return li;
+      }
+
+      FEED.slice(0, 6).reverse().forEach((item) => {
+        feedRows.appendChild(createFeedRow(item));
+      });
+
+      let feedCounter = 6;
+      setInterval(() => {
+        const item = FEED[feedCounter++ % FEED.length];
+        feedRows.prepend(createFeedRow(item));
+        while (feedRows.children.length > MAX_ROWS) {
+          feedRows.lastElementChild.remove();
+        }
+      }, 2400);
+
+      // ---------- Data section counters & split bar ----------
+      (function initDataSection() {
+        const grid = document.getElementById('dgrid');
+        const counters = Array.from(grid.querySelectorAll('[data-counter]'));
+        let activeRafs = [];
+
+        function paintCounter(el, value) {
+          const suffix = el.dataset.suffix || '';
+          const big = el.dataset.big === '1';
+          el.innerHTML = big ? `${value}<small>${suffix}</small>` : `${value}${suffix}`;
+        }
+
+        function resetCounters() {
+          activeRafs.forEach(cancelAnimationFrame);
+          activeRafs = [];
+          counters.forEach((el) => paintCounter(el, 0));
+        }
+
+        function runCounters() {
+          activeRafs.forEach(cancelAnimationFrame);
+          activeRafs = [];
+          const dur = 2200;
+          counters.forEach((el) => {
+            const to = Number(el.dataset.to);
+            const delay = Number(el.dataset.delay || 0);
+            let t0 = null;
+            const step = (t) => {
+              if (t0 === null) t0 = t + delay;
+              let k = Math.max(0, Math.min(1, (t - t0) / dur));
+              k = k === 1 ? 1 : 1 - Math.pow(2, -10 * k);
+              paintCounter(el, Math.round(to * k));
+              if (k < 1) {
+                activeRafs.push(requestAnimationFrame(step));
+              }
+            };
+            activeRafs.push(requestAnimationFrame(step));
+          });
+        }
+
+        resetCounters();
+
+        if (!('IntersectionObserver' in window)) {
+          grid.classList.add('in');
+          runCounters();
+          return;
+        }
+
+        let isActive = false;
+        const io = new IntersectionObserver(([e]) => {
+          if (e.isIntersecting) {
+            if (!isActive) {
+              isActive = true;
+              grid.classList.add('in');
+              runCounters();
+            }
+          } else if (e.boundingClientRect.top > 0 || e.boundingClientRect.bottom < 0) {
+            if (isActive) {
+              isActive = false;
+              grid.classList.remove('in');
+              resetCounters();
+            }
+          }
+        }, { threshold: 0.3 });
+        io.observe(grid);
+      })();
+
+      // ---------- Industry sliding chip rows ----------
+      (function initChips() {
+        const INDUSTRIES_ROW_1 = ['Restaurants', 'Real Estate', 'Healthcare', 'Retail', 'Construction', 'Legal', 'Automotive', 'Insurance', 'Software & SaaS', 'Manufacturing'];
+        const INDUSTRIES_ROW_2 = ['Fitness', 'Education', 'Logistics', 'Hospitality', 'Finance', 'Beauty & Salons', 'Dental', 'Home Services', 'E-commerce', 'Accounting'];
+
+        function startRow(rowEl, items, speed, reverse) {
+          rowEl.innerHTML = [...items, ...items].map((x) => `<span>${x}</span>`).join('');
+          const wrap = rowEl.parentNode;
+          let half = 0;
+          let off = 0;
+          let hover = false;
+          let last = performance.now();
+          const dir = reverse ? -1 : 1;
+
+          const measure = () => { half = rowEl.scrollWidth / 2; };
+          measure();
+          if (reverse) off = half / 2;
+
+          window.addEventListener('resize', measure);
+          wrap.addEventListener('mouseenter', () => { hover = true; });
+          wrap.addEventListener('mouseleave', () => { hover = false; });
+          if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+
+          const tick = (now) => {
+            const dt = Math.min(0.05, (now - last) / 1000);
+            last = now;
+            off += speed * (hover ? 0.3 : 1) * dt * dir;
+            if (half) off = ((off % half) + half) % half;
+            rowEl.style.transform = `translate3d(${-off}px,0,0)`;
+            requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+        }
+
+        startRow(document.getElementById('chipRow1'), INDUSTRIES_ROW_1, 40, false);
+        startRow(document.getElementById('chipRow2'), INDUSTRIES_ROW_2, 32, true);
+      })();
+
+      // ---------- Services explorer ----------
+      const SERVICES = [
+        {
+          key: 'Email Marketing',
+          tabHtml: 'Email Marketing',
+          titleHtml: 'Cold outreach and nurture emails that <span class="serif">get replies.</span>',
+          text: 'We build your prospect list, write every email and run multi-step sequences that follow up for you. Newsletters and nurture flows keep warm leads warm until they are ready to buy.',
+          list: ['Prospect list building', 'Cold outreach sequences', 'Nurture flows & newsletters', 'Inbox-friendly sending setup'],
+          demoLabel: 'Sample · cold email',
+          demoSide: 'Step 2 of 4',
+          demoHtml: `
+            <div class="mk-mail">
+              <div class="r"><span>From</span>Alex · Northline Co.</div>
+              <div class="r"><span>Subj</span>Quick idea for your Q1 pipeline</div>
+              <p>Hi Dana, saw your team just opened a second location. We help businesses like yours win more customers without adding headcount. Worth a 10-minute chat?</p>
+              <span class="b">Let’s talk →</span>
+            </div>
+            <div class="seq"><span>Day 1</span><span class="on">Day 3</span><span>Day 7</span><span>Day 14</span></div>
+          `,
+        },
+        {
+          key: 'SMS Marketing',
+          tabHtml: 'SMS <span class="serif">Marketing</span>',
+          titleHtml: 'Texts and campaigns that <span class="serif">get answers.</span>',
+          text: 'Personal one-to-one texts to new leads while interest is high, plus broadcast campaigns for offers, launches and reminders. Automated drips, opt-in lists and compliant messaging, all managed for you.',
+          list: ['Two-way 1:1 texting', 'Broadcast campaigns', 'Automated drips & reminders', 'Opt-in list management'],
+          demoLabel: 'Sample · SMS follow-up',
+          demoSide: 'Dana K.',
+          demoHtml: `
+            <div class="bub o">Hi Dana, it’s Alex from Northline. Saw you grabbed our pricing guide. Want a quick walkthrough?</div>
+            <div class="bub i">Sure, tomorrow afternoon works</div>
+            <div class="bub o l">Perfect. You’re booked for Tue at 2:00 PM ✓</div>
+            <span class="stamp">Read · 4:02 PM</span>
+          `,
+        },
+        {
+          key: 'Blog Writing',
+          tabHtml: 'Blog Writing',
+          titleHtml: 'Articles that bring buyers <span class="serif">to your door.</span>',
+          text: 'SEO blog posts written around what your customers actually search for, with a clear next step in every article so readers turn into leads instead of bouncing.',
+          list: ['Keyword research', 'SEO articles & guides', 'Lead magnets & CTAs', 'Publishing on your site'],
+          demoLabel: 'Sample · SEO article',
+          demoSide: 'Search result',
+          demoHtml: `
+            <div class="mk-blog">
+              <div class="cov">7 ways to turn visitors into <span class="serif">paying customers.</span></div>
+              <div class="bd">
+                <i style="width:92%"></i><i style="width:80%"></i><i style="width:86%"></i><i style="width:54%"></i>
+              </div>
+              <div class="ft"><span>Northline Journal</span><span>6 min read</span></div>
+            </div>
+            <div class="serp"><b>How to turn website visitors into customers</b>northline.co › blog › visitors-to-customers</div>
+          `,
+        },
+        {
+          key: 'LinkedIn Posts',
+          tabHtml: 'LinkedIn <span class="serif">Posts</span>',
+          titleHtml: 'A feed that makes decision-makers <span class="serif">notice you.</span>',
+          text: 'Posts and carousels written in your voice for your founder profile or company page. Consistent, credible content that builds trust and brings in inbound conversations.',
+          list: ['Founder & company posts', 'Carousels', 'Content calendar', 'Comment & DM follow-up'],
+          demoLabel: 'Sample · founder post',
+          demoSide: 'Carousel',
+          demoHtml: `
+            <div class="mk-li">
+              <div class="who"><span class="av">JR</span><div><b>Jordan Reyes</b><small>Founder · Northline Co.</small></div></div>
+              <p>Most sales teams give up after one follow-up. Here’s the 5-touch sequence we use instead ↓</p>
+              <div class="slide"><strong>5</strong><span>touches that turn<br />cold leads warm</span></div>
+              <div class="rx"><span>Like</span><span>Comment</span><span>Repost</span></div>
+            </div>
+          `,
+        },
+        {
+          key: 'Social Media',
+          tabHtml: 'Social Media',
+          titleHtml: 'Social media that keeps you <span class="serif">top of mind.</span>',
+          text: 'We plan, design and post content for Instagram, Facebook and TikTok. Posts, reels and stories that keep your brand visible and turn followers into enquiries.',
+          list: ['Monthly content calendar', 'Post, reel & story design', 'Captions & hashtags', 'Comment & DM follow-up'],
+          demoLabel: 'Sample · Instagram post',
+          demoSide: 'Feed',
+          demoHtml: `
+            <div class="mk-soc">
+              <div class="sh"><span class="av">NC</span><div><b>northline.co</b><small>Sponsored</small></div><span class="dots">•••</span></div>
+              <div class="img">
+                <span class="kick">New this week</span>
+                <strong>Spring drop is <span class="serif">here.</span></strong>
+                <span class="pill">DM “SPRING” for 20% off</span>
+              </div>
+              <div class="ac"><span>♡</span><span>✉</span><span>↪</span></div>
+              <p><b>northline.co</b> Fresh stock, fresh deals. Tap the link in bio before it’s gone.</p>
+            </div>
+            <div class="seq"><span class="on">Post</span><span>Reel</span><span>Story</span></div>
+          `,
+        },
+      ];
+
+      const svcTabsEl = document.getElementById('svcTabs');
+      let svcPanelEl = document.getElementById('panel');
+      let activeService = 0;
+      const svcTabButtons = [];
+
+      SERVICES.forEach((svc, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'tab';
+        btn.setAttribute('role', 'tab');
+        btn.id = `t${i}`;
+        btn.setAttribute('aria-controls', 'panel');
+        btn.innerHTML = `
+          <span class="n">${String(i + 1).padStart(2, '0')}</span>
+          <span class="t">${svc.tabHtml}</span>
+          <span class="go">→</span>
+        `;
+        btn.addEventListener('click', () => setActiveService(i));
+        btn.addEventListener('keydown', (e) => {
+          const n = SERVICES.length;
+          let next = null;
+          if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = (i + 1) % n;
+          if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = (i + n - 1) % n;
+          if (next !== null) {
+            e.preventDefault();
+            setActiveService(next);
+            svcTabButtons[next].focus();
+          }
+        });
+        svcTabsEl.appendChild(btn);
+        svcTabButtons.push(btn);
+      });
+
+      function renderServicePanel(i, animate) {
+        const s = SERVICES[i];
+        const n = SERVICES.length;
+        svcTabButtons.forEach((b, idx) => {
+          const sel = idx === i;
+          b.setAttribute('aria-selected', String(sel));
+          b.tabIndex = sel ? 0 : -1;
+        });
+
+        const nextPanel = document.createElement('div');
+        nextPanel.className = 'panel';
+        nextPanel.id = 'panel';
+        nextPanel.setAttribute('role', 'tabpanel');
+        nextPanel.setAttribute('aria-labelledby', `t${i}`);
+        if (!animate) nextPanel.style.animation = 'none';
+        nextPanel.innerHTML = `
+          <div class="p-copy">
+            <span class="mono" style="color:var(--ink-soft)">
+              ${String(i + 1).padStart(2, '0')} / ${String(n).padStart(2, '0')} · ${s.key}
+            </span>
+            <h3>${s.titleHtml}</h3>
+            <p>${s.text}</p>
+            <ul>${s.list.map((x) => `<li>${x}</li>`).join('')}</ul>
+          </div>
+          <div class="p-demo">
+            <div class="mono"><span>${s.demoLabel}</span><span>${s.demoSide}</span></div>
+            ${s.demoHtml}
+          </div>
+        `;
+        svcPanelEl.replaceWith(nextPanel);
+        svcPanelEl = nextPanel;
+      }
+
+      function setActiveService(i) {
+        if (i === activeService && svcPanelEl.children.length > 0) return;
+        activeService = i;
+        renderServicePanel(i, true);
+      }
+
+      renderServicePanel(0, false);
+
+      document.getElementById('footerServices').addEventListener('click', (e) => {
+        const a = e.target.closest('a[data-svc]');
+        if (a) setActiveService(Number(a.dataset.svc));
+      });
+
+      // ---------- Process scroll timeline ----------
+      (function initProcess() {
+        const list = document.getElementById('tlList');
+        const fill = document.getElementById('tlFill');
+        const steps = Array.from(list.querySelectorAll('.tl-step'));
+
+        function update() {
+          const r = list.getBoundingClientRect();
+          const mid = window.innerHeight * 0.55;
+          const h = Math.max(0, Math.min(r.height - 16, mid - r.top));
+          fill.style.height = `${h}px`;
+          steps.forEach((li) => {
+            li.classList.toggle('on', li.getBoundingClientRect().top < mid);
+          });
+        }
+
+        update();
+        window.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update);
+      })();
+
+      // ---------- Pricing ----------
+      const PRICING_TABS = [
+        { key: 'email', label: 'Email', icon: 'mail' },
+        { key: 'sms', label: 'SMS', icon: 'sms' },
+        { key: 'blog', label: 'Blog', icon: 'pen' },
+        { key: 'li', label: 'LinkedIn', icon: 'net' },
+        { key: 'soc', label: 'Social Media', icon: 'soc' },
+      ];
+
+      const PRICING = {
+        email: {
+          badge: 'Best value',
+          features: ['Email copy written for you', 'Campaign setup & sending', 'Monthly report'],
+          plans: [
+            { name: 'Starter', price: 99, volume: '50,000', unit: 'emails / month', meter: 5 },
+            { name: 'Growth', price: 299, volume: '250,000', unit: 'emails / month', meter: 25 },
+            { name: 'Pro', price: 499, volume: '500,000', unit: 'emails / month', meter: 50 },
+            { name: 'Scale', price: 899, volume: '1 million', unit: 'emails / month', meter: 100 },
+          ],
+        },
+        sms: {
+          badge: 'Save 10%',
+          plans: [
+            {
+              name: 'Starter', price: 499, volume: '49,900', unit: 'SMS messages / month', meter: 50, note: '1.00¢ per SMS',
+              features: ['SMS copy written for you', 'Campaigns & automations', 'Opt-in list management', 'Monthly report'],
+            },
+            {
+              name: 'Growth', price: 899, volume: '100,000', unit: 'SMS messages / month', meter: 100, note: '0.899¢ per SMS',
+              features: ['Everything in Starter', 'Advanced SMS automations', 'Audience segmentation', 'Priority campaign support'],
+            },
+          ],
+        },
+        blog: {
+          badge: 'Best value',
+          plans: [
+            {
+              name: 'Starter', price: 99, volume: '50', unit: 'SEO blog articles / month', meter: 36, note: '$1.98 per article',
+              features: ['SEO keyword research', 'AI-written for your brand', 'Automatic website publishing', 'SEO titles & meta descriptions', '1 connected website', 'Content scheduling', 'Monthly performance report'],
+            },
+            {
+              name: 'Growth', price: 199, volume: '140', unit: 'SEO blog articles / month', meter: 100, note: '$1.42 per article',
+              features: ['Everything in Starter', 'Advanced SEO keyword research', 'Up to 3 connected websites', 'Automatic internal linking', 'Content calendar & scheduling', 'Priority publishing queue', 'Monthly performance report', 'Priority email support'],
+            },
+          ],
+        },
+        li: {
+          badge: 'Best value',
+          plans: [
+            {
+              name: 'Starter', price: 99, volume: '20', unit: 'LinkedIn posts / month', meter: 33, note: '5 posts per week',
+              features: ['AI-written in your brand voice', 'Personalized content calendar', 'Industry-specific content', 'Post scheduling & publishing', '1 LinkedIn account', 'Monthly performance report'],
+            },
+            {
+              name: 'Growth', price: 299, volume: '60', unit: 'LinkedIn posts / month', meter: 100, note: 'Up to 2 posts daily',
+              features: ['Everything in Starter', 'Advanced content strategy', 'Up to 3 LinkedIn accounts', 'Thought leadership content', 'Post scheduling & publishing', 'Performance analytics', 'Priority support'],
+            },
+          ],
+        },
+        soc: {
+          badge: 'Most output',
+          features: ['Designed for your brand', 'Short-form vertical videos', 'Captions & hashtags'],
+          plans: [
+            { name: 'Starter', price: 199, volume: '4 posts + 1 video', unit: 'every week', meter: 45, note: '≈ 16 posts + 4 videos a month' },
+            { name: 'Growth', price: 299, volume: '5 posts + 3 videos', unit: 'every week', meter: 100, note: '≈ 20 posts + 12 videos a month' },
+          ],
+        },
+      };
+
+      const pricingTabsEl = document.getElementById('pricingTabs');
+      const plansGrid = document.getElementById('plansGrid');
+      const swipeDots = document.getElementById('swipeDots');
+      let currentPricing = 'email';
+      const pricingTabButtons = {};
+
+      PRICING_TABS.forEach((t) => {
+        const btn = document.createElement('button');
+        btn.setAttribute('role', 'tab');
+        btn.innerHTML = `<svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-${t.icon}" /></svg>${t.label}`;
+        btn.addEventListener('click', () => renderPricing(t.key, true));
+        pricingTabsEl.appendChild(btn);
+        pricingTabButtons[t.key] = btn;
+      });
+
+      function updateDots(slideIdx) {
+        Array.from(swipeDots.children).forEach((dot, i) => {
+          dot.classList.toggle('on', i === slideIdx);
+        });
+      }
+
+      plansGrid.addEventListener('scroll', () => {
+        const first = plansGrid.firstElementChild;
+        const w = first ? first.offsetWidth + 12 : 1;
+        const count = PRICING[currentPricing].plans.length;
+        updateDots(Math.min(Math.round(plansGrid.scrollLeft / w), count - 1));
+      });
+
+      function renderPricing(key, animate) {
+        currentPricing = key;
+        Object.entries(pricingTabButtons).forEach(([k, btn]) => {
+          btn.setAttribute('aria-selected', String(k === key));
+        });
+
+        const data = PRICING[key];
+        const count = data.plans.length;
+        plansGrid.className = `plans${count === 2 ? ' two' : ''}`;
+        plansGrid.innerHTML = data.plans.map((p, i) => {
+          const hi = i === count - 1;
+          const feats = p.features || data.features;
+          return `
+            <article class="plan${hi ? ' hi' : ''}"${animate ? '' : ' style="animation:none"'}>
+              <div class="plan-top">
+                <span class="mono">${p.name}</span>
+                ${hi ? `<span class="bdg">${data.badge}</span>` : ''}
+              </div>
+              <div class="amt"><span class="c">$</span><span class="n">${p.price}</span><span class="m">/ month</span></div>
+              <div class="vol">
+                <b>${p.volume}</b>
+                <span>${p.unit}</span>
+                <div class="meter"><i style="width:${p.meter}%"></i></div>
+                ${p.note ? `<span class="unit">${p.note}</span>` : ''}
+              </div>
+              <ul>${feats.map((f) => `<li>${f}</li>`).join('')}</ul>
+              <a class="btn ${hi ? 'btn-lime' : 'btn-ink'}" href="${BOOKING_URL}" target="_blank" rel="noopener">Get started <b>→</b></a>
+            </article>
+          `;
+        }).join('');
+
+        plansGrid.scrollLeft = 0;
+        swipeDots.innerHTML = data.plans.map((_, i) => `<i class="${i === 0 ? 'on' : ''}"></i>`).join('');
+      }
+
+      renderPricing('email', false);
+    })();
+  </script>
+</body>
+</html>
